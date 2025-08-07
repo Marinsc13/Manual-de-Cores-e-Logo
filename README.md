@@ -1,0 +1,2 @@
+Neste projeto você irá ver identidade visual desenvolvida com foco na organização da tipografia e na definição da paleta de cores. A fonte que foi utilizada é a Poppins, aplicada em diferentes tamanhos para títulos, páragrafos e textos pequenos.
+Também foi criada uma escala de tipografia com tamanhos diferentes de 14px a 40px. A paleta de cores inclui tons primários, secundários, claros, escuros, além de cores para indicar sucesso e erro. Esse conjunto facilita aplicação em diferentes materias gráficos e digitais.
